@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kidsトレード | お問い合わせフォーム</title>
+  <link rel="stylesheet" href="css/contact-form.css">
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="js/script.js"></script>
+</head>
+<body>
+  <header class="header">
+    <div class="naviber">
+      <a class="logo" href="index.html"><img src="img/logo.png"></a>
+    </div>
+  </header>
+  <div class="form-container">
+    <div class="form-body">
+      <div class="form-text">
+        <h1>お問い合わせ</h1>
+        <br>
+        <p>必須事項とごお問い合わせ内容を<br class="br-mobile">ご入力ください。<br>通常1営業日以内にご返信いたします。</p>
+      </div>        
+      <div class="form-box">
+        <form id="contact-form" action="contact-form-confirm.html" method="GET">
+          <label for="name">保護者のお名前  <span class="required">必須</span></label>
+          <input type="text" id="name" name="name" required>
+
+          <label for="company">お子様の年齢  <span class="required">必須</span></label>
+          <input type="text" id="company" name="company" required>
+
+          <label for="department">質問箇所  <span class="required">必須</span></label>
+          <input type="text" id="department" name="department" required>
+
+          <label for="message">お問い合わせ内容  <span class="required">必須</span></label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+
+          <p>プライバシーポリシーへの同意 <span class="required">必須</span></p>
+          <div class="privacy-box">
+            <input type="checkbox" class="checkbox" id="privacy" name="privacy" value="agreed" required>
+            <label for="privacy" class="privacy-label">同意する</label>
+          </div>
+          <div class="about-policy">
+            <a>プライバシーポリシーについて</a>
+            <p class="policy-text">
+              <span class="policy-section">利用目的</span><br>
+              お客様からいただいた氏名、メールアドレス等の個人情報は、お問い合わせ内容への回答および必要な情報提供のためにのみ利用いたします。<br>
+              <span class="policy-section">第三者提供の制限</span><br>
+              法令に基づく場合を除き、取得した個人情報を第三者に提供することはありません。<br>
+              <span class="policy-section">安全管理</span><br>
+              個人情報は、不正アクセス・紛失・漏えい等を防止するため、適切な安全管理措置を講じます。<br>
+              <span class="policy-section">個人情報の開示・訂正・削除</span><br>
+              ご本人からの要請があった場合、速やかに開示・訂正・削除等を行います。
+            </p>
+          </div>
+          <button type="submit" class="btn-submit">内容を確認して送信</button>
+        </form>
+      </div>
+    </div>
+  </div>
+  <footer id="footer">
+    <div class="container">
+      <p>&copy; 2025 Kidsトレード All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>

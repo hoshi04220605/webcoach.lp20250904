@@ -1,0 +1,77 @@
+@charset "UTF-8";
+.confirm-box {
+  background-color: #fff;
+  padding: 30px;
+  border-radius: 8px;
+}
+.confirm-item {
+  margin-bottom: 20px;
+  border-bottom: 1px dashed #eee;
+  padding-bottom: 15px;
+}
+.confirm-item:last-of-type {
+  border-bottom: none;
+  padding-bottom: 0;
+  margin-bottom: 30px;
+}
+.confirm-item label {
+  font-weight: bold;
+  color: #505050;
+  margin-bottom: 8px;
+  display: block;
+}
+.confirm-value {
+  background-color: #f9f9f9;
+  border: 1px solid #ddd;
+  padding: 10px;
+  border-radius: 4px;
+  color: #333;
+  word-wrap: break-word;
+  white-space: pre-wrap; 
+}
+.confirm-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 40px;
+}
+.btn-back,
+.confirm-buttons .btn-submit {
+  flex-basis: 180px; 
+  max-width: 200px; 
+  height: 50px; 
+  display: flex;
+  align-items: center; 
+  justify-content: center; 
+  padding: 0 20px;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background 0.3s ease;
+  color: #fff; 
+  text-decoration: none;
+}
+.btn-back {
+  background: #ccc;
+}
+.btn-back:hover {
+  background: #a0a0a0;
+}
+.confirm-buttons .btn-submit {
+  background: #FF7E7E; 
+}
+.confirm-buttons .btn-submit:hover {
+  background: #de5757;
+}
+/* ========================================
+// Responsive Design for max-width: 770px
+======================================== */
+@media (max-width: 770px) {
+  .br-mobile{
+  display: block;
+  }
+  .br-pc{
+  display: none;
+  }
+}

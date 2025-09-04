@@ -1,0 +1,164 @@
+@charset "UTF-8";
+
+p{
+  font-size: 16px;
+  color: #505050;
+  font-weight: normal;
+}
+body {
+  font-family: 'Rounded M+', sans-serif;
+  line-height: 1.5;
+  padding-top: 100px;
+}
+body,form, input, textarea, button {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.br-mobile{
+  display: none;
+}
+header {
+  background: #fff;
+  height: 90px;
+}
+
+.naviber{
+  width: 100%;
+  max-width: 1000px;
+  height: 90px;
+  margin: 0 auto; 
+  display: flex;
+  align-items: center; 
+}
+.naviber a{
+  height: 50px;
+}
+.naviber img{
+  width: auto;
+  height: 100%;
+  margin-left: 80px;
+}
+
+.form-container {
+  width: 100%;
+  margin: 0 auto;
+  background-color: #FDEFEF;
+}
+.form-body {
+  justify-content: space-between;
+  width: 80%;
+  max-width: 500px;
+  margin: 0 auto;
+  padding-bottom: 60px;
+}
+.form-text{
+  text-align: center;
+  padding: 50px 0;
+}
+.form-text h1 {
+  font-size: 34px;
+  margin-bottom: 10px;
+  line-height: 1.5rem;
+  color: #505050;
+  font-weight: 400;
+}
+.required{
+  color: #FF4B4B;
+  margin: 20px;
+}
+.form-text p {
+  font-size: 16px;
+  margin-bottom: 20px;
+}
+form label {
+  display: block;
+  margin-bottom: 5px;
+  color: #505050;
+  font-size: 15px;
+}
+form input, form textarea {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+}
+.privacy-box {
+  display: flex;
+  height: 20px;
+  align-items: center; 
+  justify-content: flex-start; 
+  gap: 8px;
+}
+
+.checkbox{
+  width: 15px;
+  height: 15px;
+  margin: 0;
+}
+.about-policy{
+  margin-top: 20px;
+}
+.about-policy a{
+  font-size: 15px;
+  color: #505050;
+}
+.policy-text{
+  font-size: 14px;
+  background: #fff;
+  border-radius: 8px;
+  padding: 10px 12px;
+  margin-bottom: 40px;
+  margin-top: 8px;
+}
+.policy-section{
+  font-weight: 600;
+}
+
+form .btn-submit {
+  display: table; /* 中央寄せのために追加 */
+  margin: 0 auto;
+  width: auto;
+  padding: 10px 20px;
+  background: #FF7E7E;
+  color: #fff;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  font-size: 16px;
+}
+form .btn-submit:hover {
+  background: #de5757;
+}
+#footer {
+  background-color: #fff;
+  text-align: center;
+  font-size: 1.2rem;
+  color: #fff;
+  height: 50px;
+}
+
+/* ========================================
+// Responsive Design for max-width: 770px
+======================================== */
+@media (max-width: 770px) {
+  .br-mobile{
+  display: block;
+  }
+  .br-pc{
+  display: none;
+  }
+  .header .naviber {
+    text-align: left;
+  }
+  .header .naviber img{
+    gap: 5px;
+    margin-left: 15px;
+    width: 120px;
+    height: auto;
+  }
+  .form-text h1 {
+  font-size: 28px;
+  margin-bottom: 0;
+  }
+}
